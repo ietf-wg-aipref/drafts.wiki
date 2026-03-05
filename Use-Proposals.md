@@ -1,4 +1,4 @@
-_This page catalogues proposals that have been made regarding general 'use' of data by AI._ 
+_This page catalogues proposals that have been made regarding general 'use' of data by AI. It is **only** a summary, not a record of consensus._ 
 
 # draft -02: `ai-use`
 
