@@ -91,3 +91,12 @@ The act of limiting usage and size of images. In existing implementations image 
 
 [4.6. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.6)[Video preview](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-video-preview)
 The act of limiting usage and length of videos. In existing implementations video preview preferences are typically expressed via the max-video-preview statement set in http header or HTML robots meta tags.
+
+The proposal for display-based preferences has faced several criticisms and concerns regarding its scope, applicability, and potential side effects:
+
+* Limited Scope to Web Text: A participant pointed out that the proposal seemed narrowly focused on web text-based content. He questioned how a display-text preference would be relevant or applicable to other media formats like images, or to text that exists outside of a web page surface.
+* Applicability to Non-Display Uses: A participant highlighted that the concept of "display" struggles to apply to all AI use cases. For example, in code generation, ingested code might be reused as a functioning library rather than being explicitly "displayed" as text to the user. He noted he was struggling to define "display" in a way that applies universally across different applications.
+* Risk of Perverse Incentives and Web Spam: A participant expressed concern that setting specific text-length allowances could create the "wrong incentives." He worried platforms might choose to display suboptimal or low-quality content simply because it fits within the allowed character limits, which could inadvertently increase web spam.
+* Complexity: A participant felt the draft was "a bit complicated," specifically noting that the working group might not want to stress over different modalities to the extent the draft did, and suggested the need to condense it.
+* Alignment with the Charter and Context: Some had a hard time fitting the proposal into the broader context and the working group's charter scope. He suggested that some of the specific display constraints might be better suited as additional arguments or flags alongside a more general "search" category, rather than replacing the core vocabulary entirely.
+
