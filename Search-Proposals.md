@@ -50,17 +50,25 @@ The use of assets for Search is a proper subset of AI Output usage.
 
 _From [draft-05](https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-05.html#name-search):_
 
-Using one or more assets in a search application that directs users to the location from which the assets were retrieved.
+> Using one or more assets in a search application that directs users to the location from which the assets were retrieved.
+>
+> The presentation of any asset that is included in search output includes the following conditions:
+>
+> * A reference to the location that the asset was obtained is presented as part of the output.
+> * The asset can only be represented in the output with excerpts that are drawn verbatim from it.
+>
+> An asset can be used in ranking, but not present in output.
+> 
+> Internal processing of assets to perform ranking and presentation can include the use and training of AI models. This only includes any training that is necessary to produce models used in the search application.
+>
+> With both these conditions, a preference to allow Search usage enables the presentation of links and titles in what is considered "traditional" search results.
 
-The presentation of any asset that is included in search output includes the following conditions:
+The main criticisms of this proposal and the "search" term in general include:
 
-A reference to the location that the asset was obtained is presented as part of the output.
-The asset can only be represented in the output with excerpts that are drawn verbatim from it.
-An asset can be used in ranking, but not present in output.
-
-Internal processing of assets to perform ranking and presentation can include the use and training of AI models. This only includes any training that is necessary to produce models used in the search application.
-
-With both these conditions, a preference to allow Search usage enables the presentation of links and titles in what is considered "traditional" search results.
+* The "Verbatim" Constraint and Redefining Search: The strict requirement that search outputs only use verbatim excerpts has faced significant pushback. Critics have noted that this constraint "gets us in trouble" because modern search tools frequently provide helpful summaries rather than just verbatim snippets. This has sparked ongoing mailing list discussions seeking clarification on generative search and the "verbatim" constraint, as well as an open GitHub issue (#181) arguing that the definition "attempts to redefine established search behavior".
+* Scope and Unintended Effects: There is disagreement over the boundaries of the term. GitHub issues highlight concerns that the category is "too Broad" (Issue #173) and may lead to "Unintended Effects" (Issue #187). Because the lines between traditional search and new AI applications are increasingly blurred, defining search without capturing or breaking other AI behaviors has proven problematic.
+* Calls for Replacement with Display-Based Preferences: Some working group members argue that the search category should be removed entirely in favor of "display-based preferences" (Issue #171). Proponents of this approach argue that controlling how text is presented to the user—such as specifying text length limits or requiring exact text matches—is a more precise way to restrict generative AI summaries without needing to define "search".
+* End-User Confusion: It has been pointed out that "search" is a category that lay users struggle to understand in this context. Critics argue that content creators generally care more about the purpose of a tool—specifically, whether an AI creates a competitive substitute for their work—rather than the technical classification of whether a system is performing a "search"
 
 ## draft-madhavan
 
