@@ -1,4 +1,4 @@
-_This page catalogues proposals that have been made specific to "search" or similar controls._
+_This page catalogues proposals that have been made specific to "search" or similar controls. It is **only** a summary, not a record of consensus._
 
 ## draft-01 - `search`
 
