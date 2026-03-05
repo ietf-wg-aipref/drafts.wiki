@@ -74,23 +74,23 @@ The main criticisms of this proposal and the "search" term in general include:
 
 From [draft-madhavan-aipref-displaybasedpref](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html):
 
-[4.1. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.1)[Indexing and Retrieval](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-indexing-and-retrieval)
-The act of allowing or disallowing content collected by web crawlers from being indexed or retrieved for purposes of display. Such preference mechanism can also be applied for cases where digital content is not accessible. In existing implementations, access preferences are typically expressed via the NOINDEX statement set in HTTP header or meta tags.
-
-[4.2. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.2)[Display text](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-display-text)
-The act of allowing or disallowing a reproduction of text content collected by a web crawler, except for the title if specified, from the whole or parts of the content to display portions of that content. In existing implementations preference on which text can be used for caption are expressed via the NOSNIPPET statement set in http header, HTML meta tags, or HTML tags properties (data-nosnippet).
-
-[4.3. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.3)[Display text length](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-display-text-length)
-The act of limiting the number of characters as a textual display from content collected by a web crawler. In existing implementations quotation length preferences are expressed via the max-snippet statement set in http header or HTML robots meta tags.
-
-[4.4. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.4)[Exact text match](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-exact-text-match)
-The act of limiting text content to only an exact match if displaying text content from the document. If this preference is present, text content must be quoted as is or use avoided and an explicit link back to the source of the document used in that instance. One example of existing implementation of text quotation preferences is notranslate.
-
-[4.5. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.5)[Image preview](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-image-preview)
-The act of limiting usage and size of images. In existing implementations image preview preferences are typically expressed via the max-image-preview statement set in http header or HTML meta tags.
-
-[4.6. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.6)[Video preview](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-video-preview)
-The act of limiting usage and length of videos. In existing implementations video preview preferences are typically expressed via the max-video-preview statement set in http header or HTML robots meta tags.
+> [4.1. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.1)[Indexing and Retrieval](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-indexing-and-retrieval)
+> The act of allowing or disallowing content collected by web crawlers from being indexed or retrieved for purposes of display. Such preference mechanism can also be applied for cases where digital content is not accessible. In existing implementations, access preferences are typically expressed via the NOINDEX statement set in HTTP header or meta tags.
+>
+> [4.2. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.2)[Display text](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-display-text)
+> The act of allowing or disallowing a reproduction of text content collected by a web crawler, except for the title if specified, from the whole or parts of the content to display portions of that content. In existing implementations preference on which text can be used for caption are expressed via the NOSNIPPET statement set in http header, HTML meta tags, or HTML tags properties (data-nosnippet).
+>
+> [4.3. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.3)[Display text length](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-display-text-length)
+> The act of limiting the number of characters as a textual display from content collected by a web crawler. In existing implementations quotation length preferences are expressed via the max-snippet statement set in http header or HTML robots meta tags.
+>
+> [4.4. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.4)[Exact text match](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-exact-text-match)
+> The act of limiting text content to only an exact match if displaying text content from the document. If this preference is present, text content must be quoted as is or use avoided and an explicit link back to the source of the document used in that instance. One example of existing implementation of text quotation preferences is notranslate.
+>
+> [4.5. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.5)[Image preview](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-image-preview)
+> The act of limiting usage and size of images. In existing implementations image preview preferences are typically expressed via the max-image-preview statement set in http header or HTML meta tags.
+>
+> [4.6. ](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#section-4.6)[Video preview](https://www.ietf.org/archive/id/draft-madhavan-aipref-displaybasedpref-01.html#name-video-preview)
+> The act of limiting usage and length of videos. In existing implementations video preview preferences are typically expressed via the max-video-preview statement set in http header or HTML robots meta tags.
 
 The proposal for display-based preferences has faced several criticisms and concerns regarding its scope, applicability, and potential side effects:
 
