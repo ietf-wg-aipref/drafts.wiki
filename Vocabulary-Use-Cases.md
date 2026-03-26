@@ -1,6 +1,6 @@
 # Use Cases
 
-_These are illustrative use cases, collected for the purpose of assuring that the vocabulary is able to express preferences adequately.
+_These are illustrative use cases, collected for the purpose of assuring that the vocabulary is able to express preferences adequately._
 
 Variance in how the vocabulary is attached (whether by location, client identity, or otherwise) is not considered here._
 
