@@ -16,13 +16,13 @@ Express a preference about the use of content to train a model. E.g.,
 
 Express a preference about the use of content by a model after it is trained. E.g.,
 
-4. Prefer that a blog entry not be used as input to a model
-5. Prefer that an image be used as input to a model
+1. Prefer that a blog entry not be used as input to a model
+2. Prefer that an image be used as input to a model
 
 ## Presentation
 
 Express a preference about how content is presented to users by a model. E.g.,
 
-6. Prefer that content from a Web site only be presented to users in verbatim excerpts
-7. Prefer that a blog entry be prominently linked to when its content is presented to users
-8. Prefer that content from an article be cited with its title and a link when presented to users
+1. Prefer that content from a Web site only be presented to users in verbatim excerpts
+2. Prefer that a blog entry be prominently linked to when its content is presented to users
+3. Prefer that content from an article be cited with its title and a link when presented to users
