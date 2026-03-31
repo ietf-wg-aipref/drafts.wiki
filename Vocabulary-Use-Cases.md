@@ -11,6 +11,7 @@ Express a preference about the use of content to train a model. E.g.,
 1. Prefer that a blog entry be used to train AI models
 2. Prefer that a Web site not be used to train AI models unless I have a separate agreement
 3. Prefer that an image not be used to train AI models
+4. Prefer that my content not be used to train a general AI model, but search engine indexing is still allowed
 
 ## Use
 
