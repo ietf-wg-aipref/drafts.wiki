@@ -8,21 +8,21 @@ _Variance in how the vocabulary is attached (whether by location, client identit
 
 Express a preference about the use of content to train a model. E.g.,
 
-* Prefer that a blog entry be used to train AI models
-* Prefer that a Web site not be used to train AI models unless I have a separate agreement
-* Prefer that an image not be used to train AI models unless overridden by a protocol extension
+1. Prefer that a blog entry be used to train AI models
+2. Prefer that a Web site not be used to train AI models unless I have a separate agreement
+3. Prefer that an image not be used to train AI models unless overridden by a protocol extension
 
 ## Use
 
 Express a preference about the use of content by a model after it is trained. E.g.,
 
-* Prefer that a blog entry not be used as input to a model
-* Prefer that an image be used as input to a model
+4. Prefer that a blog entry not be used as input to a model
+5. Prefer that an image be used as input to a model
 
 ## Presentation
 
 Express a preference about how content is presented to users by a model. E.g.,
 
-* Prefer that content from a Web site only be presented to users in verbatim excerpts
-* Prefer that a blog entry be prominently linked to when its content is presented to users
-* Prefer that content from an article be cited with its title and a link when presented to users
+6. Prefer that content from a Web site only be presented to users in verbatim excerpts
+7. Prefer that a blog entry be prominently linked to when its content is presented to users
+8. Prefer that content from an article be cited with its title and a link when presented to users
