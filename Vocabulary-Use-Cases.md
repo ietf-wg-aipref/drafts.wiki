@@ -36,3 +36,4 @@ Express a preference about how content is presented to users by a model. E.g.,
 ## Likely to be addressed in attachment mechanism
 
 1. Make exceptions for particular crawlers/services from the use category they are a part of
+2. Asset-specific attachment of preferences
