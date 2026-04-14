@@ -20,6 +20,8 @@ Express a preference about the use of content by a model after it is trained. E.
 1. Prefer that a blog entry not be used as input to a model
 2. Prefer that an image be used as input to a model
 3. Prefer that my content not be used as input to a model (e.g., style reference, summarization)
+4. Prefer that a web site not be used as input to a model unless it for public interest (accessibility, archiving, research, etc.)
+
 
 ## Presentation
 
