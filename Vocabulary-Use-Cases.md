@@ -32,3 +32,8 @@ Express a preference about how content is presented to users by a model. E.g.,
 3. Prefer that content from an article be cited with its title and a link when presented to users
 4. Prefer that content from a recipe is not mixed with other content to generate a new recipe when presented to users
 5. Prefer that content from a website not be presented to users without a separate agreement. 
+
+## Likely to be addressed in attachment mechanism
+
+1. Make exceptions for particular crawlers/services from the use category they are a part of
+2. Express preferences about which preference should trump in the case of conflicting preferences that might both read on a particular use or crawler/service 
