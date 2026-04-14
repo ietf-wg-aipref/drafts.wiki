@@ -37,3 +37,4 @@ Express a preference about how content is presented to users by a model. E.g.,
 
 1. Make exceptions for particular crawlers/services from the use category they are a part of
 2. Asset-specific attachment of preferences
+3. Enable private agreements for content usage, without publicly disclosing where those private agreements exist
