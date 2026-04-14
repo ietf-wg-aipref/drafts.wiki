@@ -12,6 +12,7 @@ Express a preference about the use of content to train a model. E.g.,
 2. Prefer that a Web site not be used to train AI models
 3. Prefer that an image not be used to train AI models
 4. Prefer that my content not be used to train a general AI model, but search engine indexing is still allowed
+5. Prefer that content obtained from a general-purpose web archive not be used to train AI models, where that preference was expressed at crawl time (e.g. via the Robots Exclusion Protocol or equivalent signal.)
 
 ## Use
 
