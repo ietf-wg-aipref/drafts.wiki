@@ -40,3 +40,6 @@ Express a preference about how content is presented to users by a model. E.g.,
 2. Asset-specific attachment of preferences
 3. Enable private agreements for content usage, without publicly disclosing where those private agreements exist
 4. Rules to resolve conflicting statements of preference (i) within this system, and (ii) with other systems
+5. When and how an asset-user's understanding of the preferences applicable to that asset should be updated
+6. How to handle an asset-user's desire to make multiple uses of the asset
+
