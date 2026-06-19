@@ -22,7 +22,14 @@ Express a preference about the use of content by a model after it is trained. E.
 2. Prefer that an image be used as input to a model
 3. Prefer that my content not be used as input to a model (e.g., style reference, summarization)
 4. Prefer that a web site not be used as input to a model unless it for public interest (accessibility, archiving, research, etc.)
-
+5. A user submits a prompt to an AI system. The system uses the prompt to fetch a set of documents from the web, processes them to augment the prompt with additional context, and submits the augmented prompt to the underlying AI model.
+6. A user is reading a document in a reading system where the text-to-speech feature is powered by AI. He selects a voice and hits the play button.
+7. A user submits a PDF document to a translation software powered by an AI model. He chooses a target language and requests a PDF document in return.
+8. A user submits a document containing complex wording to an AI System. He requests simplified wording that he can better understand.
+9. A user is reading an e-book in an AI-powered reading system. Because he left the book aside for some time, and the reading system tracks where he left, he requests a summary of the previous chapters.
+10. A user submits a personal image and a reference image to an AI System. He asks the software to generate a target image from the personal image, in the style of the reference image.
+11. A user sends a request to an AI system, which responds with a remix of different documents, with no hyperlink to the source of each document.
+12. A user has gathered a set of documents relative to a specific topic. He asks an AI system to process the directory containing these documents, then prompts it to provide precise answers to his questions.
 
 ## Presentation
 
