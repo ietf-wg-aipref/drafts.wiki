@@ -66,3 +66,43 @@ During the working group meetings, the draft focusing on restricting "substituti
 * Application Beyond Web Clicks: It was noted that the focus on "substitutive" use isn't strictly about reducing web clicks. It also extends to scenarios like local search—where a user has already lawfully acquired an asset and simply wants an AI to summarize it or search within it locally, meaning outbound links are irrelevant.
 
 Ultimately, while one participant noted that the proposed draft was "clear about intent," it was acknowledged that the working group had not yet had enough discussion to fully resolve these complexities
+
+
+# AI-Grounding
+
+Paul Keller [proposes](https://mailarchive.ietf.org/arch/msg/ai-control/z4YfZj3-z4TozoF16qlUldvHL6U): 
+
+> AI-Grounding: The act of using an asset as a source in generating a response to a request, as part of the operation of an AI system, where the asset is not directly provided by the client and the output does not primarily direct users to the location of the asset. This does not include the training or refinement of the AI system.
+
+and goes on to note:
+
+> The condition "does not primarily direct users to the location of the asset" distinguishes `ai-grounding` from `search`. To achieve this it uses the inverse of `search`'s defining characteristic: the `search` category is defined by outputs that primarily direct users to the source. `ai-grounding` covers uses where the output does not primarily perform that referral function. The substitution concern is therefore addressed definitionally rather than asserted.
+
+
+Martin Thomson [later summarised as](https://mailarchive.ietf.org/arch/msg/ai-control/WBxjrKtkiuh5Ta3QzB23JZaHkcQ):
+
+> Use of an asset by an AI system except for where either:
+> * assets are directly provided to the AI system,
+> * the usage is AI Training (the category we define), or
+> * the usage is Search (the category we define).
+
+
+# AI-Inference
+
+Nate Hate [proposes](https://mailarchive.ietf.org/arch/msg/ai-control/ZGAwn6yHBfK6WDYI5h5W91tlDbE):
+
+> AI-Inference: The act of using an asset for inference by an AI model that can generate content in one or more modalities (text, image, audio, etc...). Inference means all use beyond the production or refinement of an AI model.
+
+... noting that the symmetry with the current ai-training definition is intentional.
+
+
+# Grounding / Input / Remix
+
+Laurent [suggests](https://mailarchive.ietf.org/arch/msg/ai-control/0ufrAnTYHNf04P_Y48PGcSd6LIA):
+
+> AI Grounding: The act, for an AI system, of automatically selecting one or more assets for use as input to a trained AI/ML model, as part of the operation of that system.
+> 
+> AI Input: The act, for an AI system, of using one or more user-selected assets as input to an AI/ML model as part of the operation of that system.
+>
+> AI Remix: The act of using an asset in an AI system to generate an output generated from a combination of assets.
+
