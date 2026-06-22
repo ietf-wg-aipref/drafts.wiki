@@ -70,7 +70,7 @@ Ultimately, while one participant noted that the proposed draft was "clear about
 
 # AI-Grounding
 
-Paul Keller [proposes](https://mailarchive.ietf.org/arch/msg/ai-control/z4YfZj3-z4TozoF16qlUldvHL6U): 
+Paul [proposes](https://mailarchive.ietf.org/arch/msg/ai-control/z4YfZj3-z4TozoF16qlUldvHL6U): 
 
 > AI-Grounding: The act of using an asset as a source in generating a response to a request, as part of the operation of an AI system, where the asset is not directly provided by the client and the output does not primarily direct users to the location of the asset. This does not include the training or refinement of the AI system.
 
@@ -89,7 +89,7 @@ Martin Thomson [later summarised as](https://mailarchive.ietf.org/arch/msg/ai-co
 
 # AI-Inference
 
-Nate Hate [proposes](https://mailarchive.ietf.org/arch/msg/ai-control/ZGAwn6yHBfK6WDYI5h5W91tlDbE):
+Nate [proposes](https://mailarchive.ietf.org/arch/msg/ai-control/ZGAwn6yHBfK6WDYI5h5W91tlDbE):
 
 > AI-Inference: The act of using an asset for inference by an AI model that can generate content in one or more modalities (text, image, audio, etc...). Inference means all use beyond the production or refinement of an AI model.
 
