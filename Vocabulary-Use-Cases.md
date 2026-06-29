@@ -30,6 +30,8 @@ Express a preference about the use of content by a model after it is trained. E.
 10. A user submits a personal image and a reference image to an AI System. He asks the software to generate a target image from the personal image, in the style of the reference image.
 11. A user sends a request to an AI system, which responds with a remix of different documents, with no hyperlink to the source of each document.
 12. A user has gathered a set of documents relative to a specific topic. He asks an AI system to process the directory containing these documents, then prompts it to provide precise answers to his questions.
+13. A user uses an AI answer system to generate a response to a query. The AI answer system performs inference on 100 webpages to generate an answer, but the output only observably contains content of 5 of those webpages. The other 95 webpages are not observably included in the output.
+14. An already-trained AI system performs inference on a set of assets to extract knowledge, opinions, expertise, and experience. It does not immediately generate a response to a request, but instead populates an "Expertise and Experience Database".
 
 ## Presentation
 
