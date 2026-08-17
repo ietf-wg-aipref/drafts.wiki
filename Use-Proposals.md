@@ -87,13 +87,23 @@ Martin Thomson [later summarised as](https://mailarchive.ietf.org/arch/msg/ai-co
 > * the usage is Search (the category we define).
 
 
-# AI-Inference
+# AI-Inference / AI-User-Input
 
-Nate [proposes](https://mailarchive.ietf.org/arch/msg/ai-control/ZGAwn6yHBfK6WDYI5h5W91tlDbE):
+Nate [proposes](https://github.com/ietf-wg-aipref/drafts/pull/216):
 
-> AI-Inference: The act of using an asset for inference by an AI model that can generate content in one or more modalities (text, image, audio, etc...). Inference means all use beyond the production or refinement of an AI model.
+## AI System Inference {#ai-system-inference}
 
-... noting that the symmetry with the current ai-training definition is intentional.
+Using an asset for inference by an AI model that is used to generate synthetic content in one or more modalities. 
+Inference means all use beyond the modification of an AI model’s learned parameters. 
+This category does not include the use of assets that a human end user has specifically identified 
+(by providing either the asset itself or a location from which it can be retrieved).
+
+## AI User Input {#ai-user-input}
+
+Using an asset that a human end user has specifically identified 
+(by providing either the asset itself or a location from which it can be retrieved)
+for inference by an AI model that is used to generate synthetic content in one or more modalities. 
+Inference means all use beyond the modification of an AI model’s learned parameters.
 
 
 # Grounding / Input / Remix
@@ -106,3 +116,22 @@ Laurent [suggests](https://mailarchive.ietf.org/arch/msg/ai-control/0ufrAnTYHNf0
 >
 > AI Remix: The act of using an asset in an AI system to generate an output generated from a combination of assets.
 
+
+#
+
+Timid Robot [proposes](https://mailarchive.ietf.org/arch/msg/ai-control/95F2Np0MbcNfGTqq3_yXzPwhQ4I):
+
+2. Conventions and Definitions 
+  
+[...] 
+ 
+Inference:
+  All use of an AI system after the production or refinement of an AI model
+  
+[...] 
+ 
+4.x. Inference directed by user {#ai-inference-user}
+Using an asset during inference where the asset has been explicitly selected by a human user. This includes assets provided directly by the user or assets whose location has been explicitly specified by the user.
+ 
+4.y. Inference directed by system {#ai-inference-system}
+Using an asset during inference where the asset is selected by the system itself or any other mechanism that is not a human user.
