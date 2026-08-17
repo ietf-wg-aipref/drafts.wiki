@@ -117,7 +117,7 @@ Laurent [suggests](https://mailarchive.ietf.org/arch/msg/ai-control/0ufrAnTYHNf0
 > AI Remix: The act of using an asset in an AI system to generate an output generated from a combination of assets.
 
 
-#
+# inference-user / inference-system
 
 Timid Robot [proposes](https://mailarchive.ietf.org/arch/msg/ai-control/95F2Np0MbcNfGTqq3_yXzPwhQ4I):
 
