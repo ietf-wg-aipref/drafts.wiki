@@ -121,7 +121,7 @@ Laurent [suggests](https://mailarchive.ietf.org/arch/msg/ai-control/0ufrAnTYHNf0
 
 Timid Robot [proposes](https://mailarchive.ietf.org/arch/msg/ai-control/95F2Np0MbcNfGTqq3_yXzPwhQ4I):
 
-2. Conventions and Definitions 
+### 2. Conventions and Definitions 
   
 [...] 
  
@@ -130,8 +130,8 @@ Inference:
   
 [...] 
  
-4.x. Inference directed by user {#ai-inference-user}
+#### 4._x_. Inference directed by user `{#ai-inference-user}`
 Using an asset during inference where the asset has been explicitly selected by a human user. This includes assets provided directly by the user or assets whose location has been explicitly specified by the user.
  
-4.y. Inference directed by system {#ai-inference-system}
+#### 4._y_. Inference directed by system `{#ai-inference-system}`
 Using an asset during inference where the asset is selected by the system itself or any other mechanism that is not a human user.
