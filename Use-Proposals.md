@@ -116,4 +116,16 @@ Laurent [suggests](https://mailarchive.ietf.org/arch/msg/ai-control/0ufrAnTYHNf0
 >
 > AI Remix: The act of using an asset in an AI system to generate an output generated from a combination of assets.
 
-https://notes.ietf.org/2cBK7qzGRhqtAgokQRYbsw
+# Design Team Output
+
+> Use of an asset as input to a model as part of a process that generates [synthetic] [content] in one or more modalities as a result of a request, where the process does not alter the learned parameters of the model.
+
+Or, editorial tweak, replace that last clause with: "This does not include any use that fits in the AI Training usage category."
+
+Of note:
+* The key thing is the "input" aspect, which doesn't concern itself with how the input is obtained.
+* This is trying to capture the distinction between a generative model and the *use* of the model.
+* This is intentionally trying to be ephemeral, with "result of a request" as well as the explicit exclusion of training.
+* We will harmonize this with any improvements we make to AI Training and generative use definitions or language.  That includes the disposition of the text with respect to "synthetic".
+* We explicitly have not addressed the user/system aspect, which we expect the group to now debate more.
+
