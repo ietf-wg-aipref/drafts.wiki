@@ -129,3 +129,6 @@ Of note:
 * We will harmonize this with any improvements we make to AI Training and generative use definitions or language.  That includes the disposition of the text with respect to "synthetic".
 * We explicitly have not addressed the user/system aspect, which we expect the group to now debate more.
 
+## Alternative one
+
+> Ephemeral use of an asset as input to a model as part of a process that generates [synthetic] [content] in one or more modalities. This does not include any use that fits in the AI Training usage category.
