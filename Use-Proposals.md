@@ -92,16 +92,16 @@ Martin Thomson [later summarised as](https://mailarchive.ietf.org/arch/msg/ai-co
 Nate [proposes](https://github.com/ietf-wg-aipref/drafts/pull/216),
 with [assistance](https://mailarchive.ietf.org/arch/msg/ai-control/95F2Np0MbcNfGTqq3_yXzPwhQ4I) from Timid Robot:
 
-## Definition
+## 2. Definition
 
 **Inference**: All use of an AI system, except use that modifies the learned parameters of an AI model.
 
-## Inference Directed by User {#ai-inference-user}
+## 4.x.  Inference Directed by User {#ai-inference-user}
 
 Using an asset during inference where the asset has been explicitly selected by a human user. 
 This includes assets provided directly by the user or assets whose location has been explicitly specified by the user.
 
-## Inference Directed by System {#ai-inference-system}
+## 4.y. Inference Directed by System {#ai-inference-system}
 
 Using an asset during inference where the asset is selected by the system itself or any other mechanism that is not a human user.
 
