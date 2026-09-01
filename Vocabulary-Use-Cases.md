@@ -32,6 +32,15 @@ Express a preference about the use of content by a model after it is trained. E.
 12. A user has gathered a set of documents relative to a specific topic. He asks an AI system to process the directory containing these documents, then prompts it to provide precise answers to his questions.
 13. A user uses an AI answer system to generate a response to a query. The AI answer system performs inference on 100 webpages to generate an answer, but the output only observably contains content of 5 of those webpages. The other 95 webpages are not observably included in the output.
 14. An already-trained AI system performs inference on a set of assets to extract knowledge, opinions, expertise, and experience. It does not immediately generate a response to a request, but instead populates an "Expertise and Experience Database".
+15. A user clicks an "AI Summary" button built into a browser, which then triggers an AI summary of the current webpage inside a modal that blocks the webpage content and effectively substitutes for the webpage. 
+16. A user clicks a link from among a set of options presented by a system (for example, a search results page). Then after landing on the webpage, the user clicks the same "AI Summary" button as in the above example. 
+17. A user clicks a link from among a set of options presented by a system (for example, a search results page), which causes the browser to load the selected webpage and automatically generate an AI summary of the webpage without further user interaction. 
+18. A user clicks a link from among a set of options presented by a system (for example, a search results page), which causes the browser to load the selected webpage and automatically generate an AI-powered translation of the page to the user's preferred language. 
+19. A user opens a pdf in an application, which automatically generates a summary of the pdf upon opening. 
+20. A user uploads a popular video creator's catalogue of videos, transcripts, and video thumbnails to AI content generator as reference assets in order to generate similar style content for the user's spam AI video channel (which produces hundreds of low quality videos at scale, with little to no human effort). Viewers of the human creator's channel are then algorithmically recommended content from the spam channel, causing brand confusion. 
+21. A user uploads family photos and audio recordings publicly to a website. Another user downloads the photos and audio and uses an AI tool to generate deepfakes of the first user, which the second user then uses to scam the user's grandparents out of money. 
+
+
 
 ## Presentation
 
